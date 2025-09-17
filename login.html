@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8"/>
+  <meta name="viewport" content="width=device-width,initial-scale=1"/>
+  <title>Pastelería Mil Sabores — Login</title>
+
+  <!-- Bootstrap -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+  <!-- Google Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Lato&family=Pacifico&display=swap" rel="stylesheet">
+  <link href="./common/styles.css" rel="stylesheet">
+</head>
+<body>
+  <div class="container py-3">
+    <header class="d-flex justify-content-between align-items-center mb-3">
+      <h1 class="m-0">Pastelería Mil Sabores</h1>
+      <div>
+        <a href="./index.html" class="btn btn-outline-secondary btn-sm me-2">Volver al Inicio</a>
+      </div>
+    </header>
+
+    <div class="row justify-content-center">
+      <div class="col-lg-4 mb-4">
+        <!-- Login -->
+        <div id="panel-login" class="card p-3 mb-3">
+          <h5>Iniciar sesión</h5>
+          <div class="mb-2"><label class="form-label">Correo</label><input id="log-email" class="form-control" type="email"></div>
+          <div class="mb-2"><label class="form-label">Contraseña</label><input id="log-pass" class="form-control" type="password"><div id="err-login" class="form-text text-danger" style="display:none;">Correo o contraseña incorrectos</div></div>
+          <button class="btn btn-success w-100" onclick="login()">Entrar</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Scripts -->
+  <script src="./common/app.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+  <script>
+      document.addEventListener("DOMContentLoaded", () => {
+      // Asegurarse de que el panel de login esté visible al cargar la página
+      document.getElementById("panel-login").style.display = "block";
+      // Los mensajes de error se ocultan/muestran dinámicamente por la función login() en app.js
+    });
+  </script>
+</body>
+</html>
+

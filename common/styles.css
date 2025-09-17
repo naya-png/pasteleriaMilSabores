@@ -1,0 +1,117 @@
+body{ 
+    background:#FFF5E1; 
+    color:#5D4037; 
+    font-family: Lato, sans-serif; 
+}
+
+h1,h2{ 
+    font-family: Pacifico, cursive;
+}
+.card{
+    border-radius:12px; 
+}
+
+.badge-desc{ 
+    background:#FFC0CB; 
+    color:#5D4037; 
+}
+.small-note{ 
+    font-size:0.9rem; 
+    color:#5D4037; 
+    opacity:0.9; 
+}
+.categoria-badge{
+    background:#FFC0CB; 
+    color:#5D4037; 
+    margin-right:6px; 
+    padding:0.25rem 0.5rem; 
+    border-radius:8px; 
+}
+.muted{
+    color:#7a5b4a; 
+}
+.custom-msg{ 
+    font-style:italic; 
+    color:#5D4037; 
+}
+
+/* Estilo para la tarjeta de bienvenida */
+.card-bienvenida {
+  background-color: #fff8f0;
+  border: 1px solid #f5cba7;
+  border-radius: 16px;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+  text-align: center;
+  padding: 2rem;
+}
+
+/* Título con estilo artesanal */
+.card-bienvenida h2 {
+  color: #d35400;
+  font-family: 'Pacifico', cursive;
+}
+
+/* Texto descriptivo */
+.card-bienvenida p.lead {
+  color: #6c3483;
+}
+
+/* Fondo general de la página */
+body {
+  background: #FFF5E1;
+  color: #5D4037;
+  font-family: Lato, sans-serif;
+}
+
+.btn-personalizar {
+  background-color: #f8d08e;
+  color: #5D4037;
+  border: none;
+}
+
+.btn-personalizar:hover {
+  background-color: #f7c87e;
+  color: #f7e7e7;
+}
+
+.btn-agregar {
+  background-color: #fcea87;
+  color: #5D4037;
+  border: none;
+}
+
+.btn-agregar:hover {
+  background-color: #fde07f;
+  color: #fff;
+}
+.btn-catalogo {
+  background-color: #eac7c7; /* rosa empolvado */
+  color: #7A5C4B;
+  border: none;
+}
+
+.btn-catalogo:hover {
+  background-color:  #e3b6b6;
+  color: #fff;
+}
+
+.btn-carrito {
+  background-color: #f8d08e;
+  color: #7A5C4B;
+  border: none;
+}
+
+.btn-carrito:hover {
+  background-color: #f7c87e;
+  color: #fff;
+}
+.btn-sobrenosotros {
+  background-color: #f0d9c2;
+  color: #5D4037;
+  border: none;
+}
+
+.btn-sobrenosotros:hover {
+  background-color: #e4cbb5;
+  color: #fff;
+}
