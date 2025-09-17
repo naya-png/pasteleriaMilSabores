@@ -489,8 +489,8 @@ function guardarPerfil(){
   const email = document.getElementById("perfil-email").value.trim().toLowerCase();
   const dob = document.getElementById("perfil-dob").value;
   const codigo = document.getElementById("perfil-codigo").value.trim().toUpperCase();
-  if(!/^[a-zA-Z\s]+$/.test(nombre)) return alert("Nombre inválido");
-  if(!/^\S+@\S+\.\S+$/.test(email)) return alert("Email inválido");
+  if(!/^[a-zA-Z\s]+$/.test(nombre)) return alert("Nombre inválido"); //regex Nombre
+  if(!/^\S+@\S+\.\S+$/.test(email)) return alert("Email inválido"); // regex Email
   if(!dob) return alert("Fecha inválida");
 
   let descuento=0;
